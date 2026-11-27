@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administration Officielle - ArchiveSeminaire</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen font-sans">
+  <!-- Écran de verrouillage Administrateur -->
+  <div id="loginBox" class="max-w-md mx-auto mt-20 bg-white p-6 rounded-xl shadow-md">
+    <h1 class="text-xl font-bold text-[#F04E23] mb-2">Portail Admin ArchiveSeminaire</h1>
+    <p class="text-sm text-gray-600 mb-4">Accès réservé à la Commission de Musique Sacrée.</p>
+    <input type="password" id="adminPass" placeholder="Mot de passe administrateur" class="w-full border p-3 rounded-lg mb-3">
+    <button onclick="verifierAcces()" class="w-full bg-[#F04E23] text-white font-bold py-3 rounded-lg">Déverrouiller</button>
+    <p id="errMsg" class="text-red-600 text-xs mt-2 hidden">Mot de passe incorrect.</p>
+  </div>
+  <!-- Interface d'édition officielle (masquée par défaut) -->
+  <div id="adminPanel" class="hidden max-w-2xl mx-auto my-8 bg-white rounded-xl shadow-md overflow-hidden">
+    <div class="bg-[#F04E23] text-white p-5">
+      <h2 class="text-lg font-bold">Générateur Officiel de Chants (2027+)</h2>
+      <p class="text-xs opacity-90">Créez le pack officiel à diffuser aux choristes</p>
+    </div>
+    <div class="p-6 space-y-4">
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="block text-xs font-bold text-gray-700 mb-1">Séminaire</label>
+          <select id="categorie" class="w-full border p-2.5 rounded-lg bg-white">
+            <option value="regional_koudougou">Séminaire Régional (Koudougou)</option>
+            <option value="national_ouaga">Séminaire National (Ouaga)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-gray-700 mb-1">Année</label>
+          <input type="number" id="annee" value="2027" class="w-full border p-2.5 rounded-lg">
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <div>
+          <label class="block text-xs font-bold text-gray-700 mb-1">N° Chant</label>
+          <input type="number" id="numero" value="1" class="w-full border p-2.5 rounded-lg">
+        </div>
+        <div class="col-span-2">
+          <label class="block text-xs font-bold text-gray-700 mb-1">Titre du Chant *</label>
+          <input type="text" id="titre" placeholder="Ex: Cantique de l'Unité" class="w-full border p-2.5 rounded-lg">
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="block text-xs font-bold text-gray-700 mb-1">Compositeur</label>
+          <input type="text" id="compositeur" placeholder="Nom du compositeur" class="w-full border p-2.5 rounded-lg">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-gray-700 mb-1">Tonalité</label>
+          <input type="text" id="tonalite" value="Sol Majeur" class="w-full border p-2.5 rounded-lg">
+        </div>
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-gray-700 mb-1">Paroles complètes (séparez les couplets par une ligne vide)</label>
+        <textarea id="parolesRaw" rows="6" placeholder="1. Premier couplet...&#10;&#10;Refrain&#10;Texte du refrain..." class="w-full border p-2.5 rounded-lg"></textarea>
+      </div>
+      <button onclick="ajouterAuPack()" class="w-full bg-[#616161] text-white font-bold py-3 rounded-lg">+ Ajouter ce chant au pack</button>
+      <div class="border-t pt-4">
+        <p class="text-sm font-bold mb-2">Chants préparés dans le pack : <span id="countChants" class="text-[#F04E23]">0</span></p>
+        <button onclick="telechargerPack()" class="w-full bg-green-600 text-white font-bold py-3 rounded-lg">Télécharger le Pack Officiel (.json)</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    const MOT_DE_PASSE = "boulyi2026";
+    let packChants = [];
+
+    function verifierAcces() {
+      if (document.getElementById('adminPass').value === MOT_DE_PASSE) {
+        document.getElementById('loginBox').classList.add('hidden');
+        document.getElementById('adminPanel').classList.remove('hidden');
+      } else {
+        document.getElementById('errMsg').classList.remove('hidden');
+      }
+    }
+
+    function ajouterAuPack() {
+      const titre = document.getElementById('titre').value.trim();
+      if (!titre) return alert("Le titre est obligatoire.");
+      const cat = document.getElementById('categorie').value;
+      const annee = parseInt(document.getElementById('annee').value);
+      const num = parseInt(document.getElementById('numero').value);
+      const slug = titre.toLowerCase().replace(/[^a-z0-9]+/g, '_');
+      const dossier = cat === 'regional_koudougou' ? `koudougou_${annee}/${slug}` : `ouaga_${annee}/${slug}`;
+
+      const blocs = document.getElementById('parolesRaw').value.trim().split(/\n\s*\n/);
+      const paroles = blocs.map((b, i) => {
+        const lignes = b.split('\n').map(l => l.trim()).filter(Boolean);
+        const isRefrain = lignes[0]?.toLowerCase().startsWith('refrain');
+        return {
+          type: isRefrain ? 'refrain' : 'strophe',
+          numero: isRefrain ? undefined : i + 1,
+          lignes: isRefrain ? lignes.slice(1) : lignes
+        };
+      });
+
+      packChants.push({
+        id: `${cat === 'regional_koudougou' ? 'sr' : 'sn'}-${annee}-${slug}`,
+        categorie: cat,
+        annee: annee,
+        numero: num,
+        titre: titre,
+        compositeur: document.getElementById('compositeur').value.trim() || 'Inconnu',
+        tonalite: document.getElementById('tonalite').value.trim(),
+        hasAudio: true,
+        hasPartition: true,
+        partitionUrl: `/assets/chants/${dossier}/partition.jpg`,
+        audios: {
+          ensemble: `/assets/chants/${dossier}/ensemble.mp3`,
+          soprano: `/assets/chants/${dossier}/soprano.mp3`,
+          alto: `/assets/chants/${dossier}/alto.mp3`,
+          tenor: `/assets/chants/${dossier}/tenor.mp3`,
+          basse: `/assets/chants/${dossier}/basse.mp3`
+        },
+        paroles: paroles
+      });
+
+      document.getElementById('countChants').innerText = packChants.length;
+      document.getElementById('titre').value = '';
+      document.getElementById('parolesRaw').value = '';
+      alert("Chant ajouté au pack !");
+    }
+
+    function telechargerPack() {
+      if (!packChants.length) return alert("Ajoutez au moins un chant.");
+      const blob = new Blob([JSON.stringify(packChants, null, 2)], { type: "application/json" });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `pack_seminaire_${packChants[0].annee}.json`;
+      a.click();
+    }
+  </script>
+</body>
+</html>
