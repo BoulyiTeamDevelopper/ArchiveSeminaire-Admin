@@ -1,138 +1,254 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Administration Officielle - ArchiveSeminaire</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portail Admin - ArchiveSeminaire</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-gray-100 min-h-screen font-sans">
-  <!-- Écran de verrouillage Administrateur -->
-  <div id="loginBox" class="max-w-md mx-auto mt-20 bg-white p-6 rounded-xl shadow-md">
-    <h1 class="text-xl font-bold text-[#F04E23] mb-2">Portail Admin ArchiveSeminaire</h1>
-    <p class="text-sm text-gray-600 mb-4">Accès réservé à la Commission de Musique Sacrée.</p>
-    <input type="password" id="adminPass" placeholder="Mot de passe administrateur" class="w-full border p-3 rounded-lg mb-3">
-    <button onclick="verifierAcces()" class="w-full bg-[#F04E23] text-white font-bold py-3 rounded-lg">Déverrouiller</button>
-    <p id="errMsg" class="text-red-600 text-xs mt-2 hidden">Mot de passe incorrect.</p>
+<body class="bg-gray-100 text-gray-800 min-h-screen flex items-center justify-center p-4">
+  <div id="loginBox" class="bg-white w-full max-w-md rounded-2xl shadow-lg p-6 space-y-4">
+    <h1 class="text-2xl font-bold text-orange-600">Portail Admin ArchiveSeminaire</h1>
+    <p class="text-sm text-gray-500">Accès réservé à la Commission de Musique Sacrée.</p>
+    <input id="adminPassInput" type="password" placeholder="Mot de passe administrateur"
+      class="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500" />
+    <button onclick="checkLogin()"
+      class="w-full bg-orange-600 hover:bg-orange-700 text-white font-semibold py-3 rounded-xl transition">
+      Déverrouiller
+    </button>
+    <p id="loginError" class="text-red-600 text-sm hidden">Mot de passe incorrect.</p>
   </div>
-  <!-- Interface d'édition officielle (masquée par défaut) -->
-  <div id="adminPanel" class="hidden max-w-2xl mx-auto my-8 bg-white rounded-xl shadow-md overflow-hidden">
-    <div class="bg-[#F04E23] text-white p-5">
-      <h2 class="text-lg font-bold">Générateur Officiel de Chants (2027+)</h2>
-      <p class="text-xs opacity-90">Créez le pack officiel à diffuser aux choristes</p>
-    </div>
-    <div class="p-6 space-y-4">
-      <div class="grid grid-cols-2 gap-3">
-        <div>
-          <label class="block text-xs font-bold text-gray-700 mb-1">Séminaire</label>
-          <select id="categorie" class="w-full border p-2.5 rounded-lg bg-white">
-            <option value="regional_koudougou">Séminaire Régional (Koudougou)</option>
-            <option value="national_ouaga">Séminaire National (Ouaga)</option>
-          </select>
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-gray-700 mb-1">Année</label>
-          <input type="number" id="annee" value="2027" class="w-full border p-2.5 rounded-lg">
-        </div>
-      </div>
-      <div class="grid grid-cols-3 gap-3">
-        <div>
-          <label class="block text-xs font-bold text-gray-700 mb-1">N° Chant</label>
-          <input type="number" id="numero" value="1" class="w-full border p-2.5 rounded-lg">
-        </div>
-        <div class="col-span-2">
-          <label class="block text-xs font-bold text-gray-700 mb-1">Titre du Chant *</label>
-          <input type="text" id="titre" placeholder="Ex: Cantique de l'Unité" class="w-full border p-2.5 rounded-lg">
-        </div>
-      </div>
-      <div class="grid grid-cols-2 gap-3">
-        <div>
-          <label class="block text-xs font-bold text-gray-700 mb-1">Compositeur</label>
-          <input type="text" id="compositeur" placeholder="Nom du compositeur" class="w-full border p-2.5 rounded-lg">
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-gray-700 mb-1">Tonalité</label>
-          <input type="text" id="tonalite" value="Sol Majeur" class="w-full border p-2.5 rounded-lg">
-        </div>
-      </div>
+
+  <div id="adminPanel" class="hidden bg-white w-full max-w-xl rounded-2xl shadow-lg overflow-hidden my-6">
+    <div class="bg-orange-600 text-white px-6 py-4 flex justify-between items-center">
       <div>
-        <label class="block text-xs font-bold text-gray-700 mb-1">Paroles complètes (séparez les couplets par une ligne vide)</label>
-        <textarea id="parolesRaw" rows="6" placeholder="1. Premier couplet...&#10;&#10;Refrain&#10;Texte du refrain..." class="w-full border p-2.5 rounded-lg"></textarea>
+        <h2 class="text-lg font-bold">Administration ArchiveSeminaire</h2>
+        <p class="text-xs text-orange-100">Gestion Paroles, Partition & 5 Voix</p>
       </div>
-      <button onclick="ajouterAuPack()" class="w-full bg-[#616161] text-white font-bold py-3 rounded-lg">+ Ajouter ce chant au pack</button>
-      <div class="border-t pt-4">
-        <p class="text-sm font-bold mb-2">Chants préparés dans le pack : <span id="countChants" class="text-[#F04E23]">0</span></p>
-        <button onclick="telechargerPack()" class="w-full bg-green-600 text-white font-bold py-3 rounded-lg">Télécharger le Pack Officiel (.json)</button>
+      <span id="badgeCount" class="bg-white text-orange-600 font-bold text-xs px-3 py-1 rounded-full">0 chant(s)</span>
+    </div>
+
+    <div class="p-6 space-y-6">
+      <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 space-y-3">
+        <p class="text-sm font-semibold text-orange-900">1. Charger une base existante (Optionnel)</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <button onclick="loadFromGitHub()"
+            class="bg-white border border-orange-300 hover:bg-orange-100 text-orange-800 text-sm font-medium py-2.5 px-3 rounded-lg transition">
+            ☁️ Charger depuis GitHub
+          </button>
+          <label class="bg-white border border-orange-300 hover:bg-orange-100 text-orange-800 text-sm font-medium py-2.5 px-3 rounded-lg text-center cursor-pointer transition">
+            📂 Importer ancien (.json)
+            <input type="file" accept=".json,application/json" onchange="importOldJson(event)" class="hidden" />
+          </label>
+        </div>
+        <p id="loadStatus" class="text-xs text-gray-600"></p>
+      </div>
+      <div class="space-y-4">
+        <p class="text-sm font-semibold text-gray-700">2. Ajouter un nouveau chant</p>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-medium text-gray-600 mb-1">Séminaire</label>
+            <select id="seminaire" class="w-full border border-gray-300 rounded-xl px-3 py-2.5 bg-white">
+              <option value="Séminaire Régional (Koudougou)">Séminaire Régional (Koudougou)</option>
+              <option value="Séminaire National (Ouaga)">Séminaire National (Ouaga)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-gray-600 mb-1">Année</label>
+            <input id="annee" type="number" value="2026" class="w-full border border-gray-300 rounded-xl px-3 py-2.5" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs font-medium text-gray-600 mb-1">N° Chant</label>
+            <input id="numero" type="number" value="1" class="w-full border border-gray-300 rounded-xl px-3 py-2.5" />
+          </div>
+          <div class="col-span-2">
+            <label class="block text-xs font-medium text-gray-600 mb-1">Titre du Chant *</label>
+            <input id="titre" type="text" placeholder="Ex: Bamb saka Wennam tongo" class="w-full border border-gray-300 rounded-xl px-3 py-2.5" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-medium text-gray-600 mb-1">Compositeur</label>
+            <input id="compositeur" type="text" placeholder="Ex: BAMA B. Elisée" class="w-full border border-gray-300 rounded-xl px-3 py-2.5" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-gray-600 mb-1">Tonalité</label>
+            <input id="tonalite" type="text" placeholder="Ex: Sol Majeur" class="w-full border border-gray-300 rounded-xl px-3 py-2.5" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-medium text-gray-600 mb-1">Paroles complètes (texte direct)</label>
+          <textarea id="paroles" rows="4" placeholder="1. Premier couplet..." class="w-full border border-gray-300 rounded-xl p-3"></textarea>
+        </div>
+        <div class="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span class="text-xs font-bold text-gray-700">3. Fichiers GitHub (Paroles, Partition & 5 Pistes)</span>
+            <button type="button" onclick="autoFillMediaUrls()"
+              class="bg-orange-100 hover:bg-orange-200 text-orange-800 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
+              ⚡ Auto-remplir depuis le dossier
+            </button>
+          </div>
+          <div>
+            <label class="block text-xs text-gray-500 mb-1">Dossier médias sur GitHub (ex: koudougou-2026/chant-1)</label>
+            <input id="mediaFolder" type="text" placeholder="koudougou-2026/chant-1"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 text-xs bg-white" />
+          </div>
+          <div class="space-y-2 pt-1">
+            <input id="parolesUrl" type="url" placeholder="URL Paroles (paroles.txt)" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-xs bg-white" />
+            <input id="partitionUrl" type="url" placeholder="URL Partition (partition.jpg)" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-xs bg-white" />
+            <input id="audioEnsemble" type="url" placeholder="URL Audio Ensemble (ensemble.mp3)" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-xs bg-white" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <input id="audioSoprano" type="url" placeholder="URL Soprano (soprano.mp3)" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-xs bg-white" />
+              <input id="audioAlto" type="url" placeholder="URL Alto (alto.mp3)" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-xs bg-white" />
+              <input id="audioTenor" type="url" placeholder="URL Ténor (tenor.mp3)" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-xs bg-white" />
+              <input id="audioBasse" type="url" placeholder="URL Basse (basse.mp3)" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-xs bg-white" />
+            </div>
+          </div>
+        </div>
+
+        <button onclick="addChant()"
+          class="w-full bg-gray-800 hover:bg-gray-900 text-white font-semibold py-3 rounded-xl transition">
+          + Ajouter ce chant au pack
+        </button>
+      </div>
+
+      <div class="border-t pt-4 space-y-3">
+        <div class="flex justify-between items-center">
+          <span class="text-sm font-semibold">Chants préparés dans le pack : <span id="packCount" class="text-orange-600">0</span></span>
+          <button onclick="clearPack()" class="text-xs text-red-600 hover:underline">Tout vider</button>
+        </div>
+        <ul id="chantsList" class="max-h-48 overflow-y-auto divide-y divide-gray-100 border rounded-xl bg-gray-50 px-3"></ul>
+        <button onclick="downloadJson()"
+          class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl shadow transition">
+          Télécharger le Pack Officiel (.json)
+        </button>
       </div>
     </div>
   </div>
   <script>
-    const MOT_DE_PASSE = "boulyi2026";
+    const ADMIN_PASS = "Bama2991@#";
+    const BASE_GITHUB_URL = "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin";
+    const GITHUB_JSON_URL = `${BASE_GITHUB_URL}/chants_officiels.json`;
     let packChants = [];
 
-    function verifierAcces() {
-      if (document.getElementById('adminPass').value === MOT_DE_PASSE) {
-        document.getElementById('loginBox').classList.add('hidden');
-        document.getElementById('adminPanel').classList.remove('hidden');
+    function checkLogin() {
+      if (document.getElementById("adminPassInput").value === ADMIN_PASS) {
+        document.getElementById("loginBox").classList.add("hidden");
+        document.getElementById("adminPanel").classList.remove("hidden");
       } else {
-        document.getElementById('errMsg').classList.remove('hidden');
+        document.getElementById("loginError").classList.remove("hidden");
       }
     }
 
-    function ajouterAuPack() {
-      const titre = document.getElementById('titre').value.trim();
-      if (!titre) return alert("Le titre est obligatoire.");
-      const cat = document.getElementById('categorie').value;
-      const annee = parseInt(document.getElementById('annee').value);
-      const num = parseInt(document.getElementById('numero').value);
-      const slug = titre.toLowerCase().replace(/[^a-z0-9]+/g, '_');
-      const dossier = cat === 'regional_koudougou' ? `koudougou_${annee}/${slug}` : `ouaga_${annee}/${slug}`;
-
-      const blocs = document.getElementById('parolesRaw').value.trim().split(/\n\s*\n/);
-      const paroles = blocs.map((b, i) => {
-        const lignes = b.split('\n').map(l => l.trim()).filter(Boolean);
-        const isRefrain = lignes[0]?.toLowerCase().startsWith('refrain');
-        return {
-          type: isRefrain ? 'refrain' : 'strophe',
-          numero: isRefrain ? undefined : i + 1,
-          lignes: isRefrain ? lignes.slice(1) : lignes
-        };
-      });
-
-      packChants.push({
-        id: `${cat === 'regional_koudougou' ? 'sr' : 'sn'}-${annee}-${slug}`,
-        categorie: cat,
-        annee: annee,
-        numero: num,
-        titre: titre,
-        compositeur: document.getElementById('compositeur').value.trim() || 'Inconnu',
-        tonalite: document.getElementById('tonalite').value.trim(),
-        hasAudio: true,
-        hasPartition: true,
-        partitionUrl: `/assets/chants/${dossier}/partition.jpg`,
-        audios: {
-          ensemble: `/assets/chants/${dossier}/ensemble.mp3`,
-          soprano: `/assets/chants/${dossier}/soprano.mp3`,
-          alto: `/assets/chants/${dossier}/alto.mp3`,
-          tenor: `/assets/chants/${dossier}/tenor.mp3`,
-          basse: `/assets/chants/${dossier}/basse.mp3`
-        },
-        paroles: paroles
-      });
-
-      document.getElementById('countChants').innerText = packChants.length;
-      document.getElementById('titre').value = '';
-      document.getElementById('parolesRaw').value = '';
-      alert("Chant ajouté au pack !");
+    function autoFillMediaUrls() {
+      const folder = document.getElementById("mediaFolder").value.trim().replace(/^\/+|\/+$/g, "");
+      if (!folder) return alert("Saisissez d'abord le nom du dossier (ex: koudougou-2026/chant-1).");
+      const prefix = `${BASE_GITHUB_URL}/medias/${folder}`;
+      document.getElementById("parolesUrl").value = `${prefix}/paroles.txt`;
+      document.getElementById("partitionUrl").value = `${prefix}/partition.jpg`;
+      document.getElementById("audioEnsemble").value = `${prefix}/ensemble.mp3`;
+      document.getElementById("audioSoprano").value = `${prefix}/soprano.mp3`;
+      document.getElementById("audioAlto").value = `${prefix}/alto.mp3`;
+      document.getElementById("audioTenor").value = `${prefix}/tenor.mp3`;
+      document.getElementById("audioBasse").value = `${prefix}/basse.mp3`;
     }
 
-    function telechargerPack() {
-      if (!packChants.length) return alert("Ajoutez au moins un chant.");
-      const blob = new Blob([JSON.stringify(packChants, null, 2)], { type: "application/json" });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = `pack_seminaire_${packChants[0].annee}.json`;
-      a.click();
+    function mergeChants(incoming) {
+      let added = 0;
+      incoming.forEach(item => {
+        if (!packChants.some(c => c.titre === item.titre && String(c.annee) === String(item.annee))) {
+          packChants.push(item);
+          added++;
+        }
+      });
+      renderPack();
+      return added;
+    }
+
+    function importOldJson(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          const added = mergeChants(Array.isArray(parsed) ? parsed : (parsed.chants || []));
+          document.getElementById("loadStatus").textContent = `✅ ${added} chant(s) importé(s) depuis ${file.name}.`;
+        } catch (err) { alert("Fichier JSON invalide."); }
+      };
+      reader.readAsText(file);
+    }
+
+    async function loadFromGitHub() {
+      const statusEl = document.getElementById("loadStatus");
+      statusEl.textContent = "⏳ Chargement depuis GitHub...";
+      try {
+        const res = await fetch(`${GITHUB_JSON_URL}?t=${Date.now()}`);
+        if (!res.ok) throw new Error();
+        const parsed = await res.json();
+        const added = mergeChants(Array.isArray(parsed) ? parsed : (parsed.chants || []));
+        statusEl.textContent = `✅ ${added} chant(s) récupéré(s) depuis GitHub.`;
+      } catch (err) { statusEl.textContent = "⚠️ Aucun fichier chants_officiels.json trouvé en ligne."; }
+    }
+
+    function addChant() {
+      const titre = document.getElementById("titre").value.trim();
+      if (!titre) return alert("Veuillez saisir le titre du chant.");
+      const num = parseInt(document.getElementById("numero").value, 10) || 1;
+      packChants.push({
+        id: "chant_" + Date.now(),
+        seminaire: document.getElementById("seminaire").value,
+        annee: parseInt(document.getElementById("annee").value, 10) || 2026,
+        numero: num,
+        titre: titre,
+        compositeur: document.getElementById("compositeur").value.trim() || "Inconnu",
+        tonalite: document.getElementById("tonalite").value.trim() || "",
+        paroles: document.getElementById("paroles").value.trim(),
+        parolesUrl: document.getElementById("parolesUrl").value.trim(),
+        partition: document.getElementById("partitionUrl").value.trim(),
+        audios: {
+          ensemble: document.getElementById("audioEnsemble").value.trim(),
+          soprano: document.getElementById("audioSoprano").value.trim(),
+          alto: document.getElementById("audioAlto").value.trim(),
+          tenor: document.getElementById("audioTenor").value.trim(),
+          basse: document.getElementById("audioBasse").value.trim()
+        }
+      });
+      ["titre","paroles","parolesUrl","partitionUrl","audioEnsemble","audioSoprano","audioAlto","audioTenor","audioBasse"].forEach(id => document.getElementById(id).value = "");
+      document.getElementById("numero").value = num + 1;
+      renderPack();
+    }
+
+    function removeChant(index) { packChants.splice(index, 1); renderPack(); }
+    function clearPack() { if (confirm("Vider toute la liste préparée ?")) { packChants = []; renderPack(); } }
+
+    function renderPack() {
+      document.getElementById("packCount").textContent = packChants.length;
+      document.getElementById("badgeCount").textContent = `${packChants.length} chant(s)`;
+      document.getElementById("chantsList").innerHTML = packChants.map((c, idx) => `
+        <li class="py-2 flex justify-between items-center text-xs">
+          <div>
+            <span class="font-bold text-gray-800">${c.numero}. ${c.titre}</span>
+            <span class="text-gray-500 block">${c.seminaire} • ${c.annee} ${c.audios?.ensemble ? '• 🎵 Médias OK' : ''}</span>
+          </div>
+          <button onclick="removeChant(${idx})" class="text-red-500 font-bold px-2 py-1">✕</button>
+        </li>
+      `).join("");
+    }
+
+    function downloadJson() {
+      if (packChants.length === 0) return alert("Ajoutez au moins un chant.");
+      const blob = new Blob([JSON.stringify({ updatedAt: new Date().toISOString(), chants: packChants }, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "chants_officiels.json";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      URL.revokeObjectURL(url);
     }
   </script>
 </body>
