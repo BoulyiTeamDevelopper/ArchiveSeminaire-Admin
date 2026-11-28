@@ -18,6 +18,26 @@
         "alto": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/Alto.mp3",
         "tenor": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/Tenor.mp3",
         "basse": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/Basse.mp3"
+      },
+      "partitionUrl": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/Partition.jpg"
+    },
+    {
+      "id": "regional_koudougou-2024-1",
+      "categorie": "regional_koudougou",
+      "annee": 2024,
+      "numero": 1,
+      "titre": "Chant Séminaire Régional 2024",
+      "compositeur": "Répertoire Séminaire",
+      "tonalite": "Do Majeur",
+      "lieu": "Koudougou",
+      "paroles": "Voir la partition ou les paroles jointes.",
+      "partitionUrl": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Partition.jpg",
+      "audios": {
+        "ensemble": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Ensemble.mp3",
+        "soprano": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Soprano.mp3",
+        "alto": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Alto.mp3",
+        "tenor": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Tenor.mp3",
+        "basse": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Basse.mp3"
       }
     }
   ]
