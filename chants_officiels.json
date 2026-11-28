@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-11-28T09:03:59.814Z",
+  "updatedAt": "2026-11-28T11:38:49.131Z",
   "chants": [
     {
-      "id": "chant_1795856619874",
+      "id": "chant_1795865791098",
       "seminaire": "Séminaire Régional (Koudougou)",
-      "annee": 2024,
+      "annee": 2025,
       "numero": 1,
-      "titre": "A Golgotha, l'Agneau sans tache",
+      "titre": "Kis Krist Kasey zing fâa",
       "compositeur": "Inconnu",
-      "tonalite": "LAb",
-      "paroles": "A Golgotha, I'Agneau sans tache\n\nGme:Lab\n\n1._A Golgotha,I'Agneau sans tache\nNous offre I'accès au saint lieu;\nA I'adversaire il nous arrache:\nVoilà I'Agneau de Dieu.\n\n2._Sa voix d'amour pleine de charmes,\nRépond meme au plus faible væu.\nPécheur contrit,sèche tes larmes!\nViens à I'Agneau de Dieu.\n\n3._Faible et lassé dans la détresse,\nDe mon péché faisant I'aveu,\nEn Jésus je trouve allégresse!\nVoilà I'Agneau de Dieu.\n\n4._Son sang versé,source féconde,\nProclame la grace en tout lieu;\nI ôte le péché du monde.\nVoilà I'Agneau de Dieu.",
-      "parolesUrl": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/paroles.txt",
-      "partition": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Partition.jpg",
+      "tonalite": "Sol",
+      "paroles": "1.Kis Christ kaset ziig faa, \nda yaas ye keng taore,\nNeb wusgo keta lik puga, \nbamb guuda viim koeega,\nBamb na pa weng pug bii?\nbamb sen na ka bang Christ,\nTond maanda  boe bamb faa yinga, maan Wennam tuum daar faa.\n\n2.Kis Christ kaset ziig faa, \nMoone bamb koenoogo,\nTi neb kuung sen kiid yelwen pug na te la paam faagre,\nChrist ki neb faa yinga,\nla bamb ka toen bange,\nNeb san ka sak Wennam boolgo, \nla moon bamb koenoogo.\n\n3.Kis Christ kaset ziig faa, \nbamb kaset damb na moon,\nFaagre koeega buud faa suka, \nne Jesus yuur songo,\nYamb san ka toen keng yig,\nti moon Christ koenoogo,\nBiy puus neb nins ying sen kenga, la kis kaset daar faa.\n\nRefrain:\n                     Soprano+Alto:\nTond na ko la d puuse, tond na kis kaset ziig faa,\nTi tus keema duniya tek faa, na bang faagda nonglem.\n                         Tenor+Basse:\nTond na ko mense la d puuse daar faa, tond na kis kaset ziigfaa,Ziig faa, ti tus keema duniya tek faa, na bang faagda nonglem.",
+      "parolesUrl": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/paroles.txt",
+      "partition": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/partition.jpg",
       "audios": {
-        "ensemble": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Ensemble.mp3",
-        "soprano": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Soprano.mp3",
-        "alto": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Alto.mp3",
-        "tenor": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Tenor.mp3",
-        "basse": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2024/chant-1/Basse.mp3"
+        "ensemble": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/ensemble.mp3",
+        "soprano": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/soprano.mp3",
+        "alto": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/alto.mp3",
+        "tenor": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/tenor.mp3",
+        "basse": "https://boulyiteamdevelopper.github.io/ArchiveSeminaire-Admin/medias/koudougou-2025/chant-1/basse.mp3"
       }
     }
   ]
