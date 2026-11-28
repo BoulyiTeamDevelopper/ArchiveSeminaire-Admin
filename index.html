@@ -150,12 +150,12 @@
       if (!folder) return alert("Saisissez d'abord le nom du dossier (ex: koudougou-2026/chant-1).");
       const prefix = `${BASE_GITHUB_URL}/medias/${folder}`;
       document.getElementById("parolesUrl").value = `${prefix}/paroles.txt`;
-      document.getElementById("partitionUrl").value = `${prefix}/partition.jpg`;
-      document.getElementById("audioEnsemble").value = `${prefix}/ensemble.mp3`;
-      document.getElementById("audioSoprano").value = `${prefix}/soprano.mp3`;
-      document.getElementById("audioAlto").value = `${prefix}/alto.mp3`;
-      document.getElementById("audioTenor").value = `${prefix}/tenor.mp3`;
-      document.getElementById("audioBasse").value = `${prefix}/basse.mp3`;
+      document.getElementById("partitionUrl").value = `${prefix}/Partition.jpg`;
+      document.getElementById("audioEnsemble").value = `${prefix}/Ensemble.mp3`;
+      document.getElementById("audioSoprano").value = `${prefix}/Soprano.mp3`;
+      document.getElementById("audioAlto").value = `${prefix}/Alto.mp3`;
+      document.getElementById("audioTenor").value = `${prefix}/Tenor.mp3`;
+      document.getElementById("audioBasse").value = `${prefix}/Basse.mp3`;
     }
 
     function mergeChants(incoming) {
