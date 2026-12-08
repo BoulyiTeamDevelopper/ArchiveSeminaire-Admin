@@ -148,14 +148,15 @@
     function autoFillMediaUrls() {
       const folder = document.getElementById("mediaFolder").value.trim().replace(/^\/+|\/+$/g, "");
       if (!folder) return alert("Saisissez d'abord le nom du dossier (ex: koudougou-2026/chant-1).");
-      const prefix = `${BASE_GITHUB_URL}/medias/${folder}`;
-      document.getElementById("parolesUrl").value = `${prefix}/paroles.txt`;
-      document.getElementById("partitionUrl").value = `${prefix}/Partition.jpg`;
-      document.getElementById("audioEnsemble").value = `${prefix}/Ensemble.mp3`;
-      document.getElementById("audioSoprano").value = `${prefix}/Soprano.mp3`;
-      document.getElementById("audioAlto").value = `${prefix}/Alto.mp3`;
-      document.getElementById("audioTenor").value = `${prefix}/Tenor.mp3`;
-      document.getElementById("audioBasse").value = `${prefix}/Basse.mp3`;
+      const slug = folder.replace(/\//g, "_");
+      const prefix = `https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/${slug}`;
+      document.getElementById("parolesUrl").value = `${prefix}_paroles.txt`;
+      document.getElementById("partitionUrl").value = `${prefix}_Partition.jpg`;
+      document.getElementById("audioEnsemble").value = `${prefix}_Ensemble.mp3`;
+      document.getElementById("audioSoprano").value = `${prefix}_Soprano.mp3`;
+      document.getElementById("audioAlto").value = `${prefix}_Alto.mp3`;
+      document.getElementById("audioTenor").value = `${prefix}_Tenor.mp3`;
+      document.getElementById("audioBasse").value = `${prefix}_Basse.mp3`;
     }
 
     function mergeChants(incoming) {
