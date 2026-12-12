@@ -351,6 +351,177 @@
         "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2025_chant-9_Tenor.mp3",
         "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2025_chant-9_Basse.mp3"
       }
+    },
+    {
+      "id": "chant_1797097776960",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 1,
+      "titre": "Bamb saka Wennam tongo",
+      "compositeur": "Inconnu",
+      "tonalite": "DO",
+      "paroles": "1.Babisa yibu yâaka yâama ti na keen yiikandme,\nAd ya tongo Wennam sen vigli,\nWennam ning yamb barka.\n\n2. Yiikandema ka mand nê yâagbo, yaa tongo hakiika,\nDunda yamb lebega yinga ye,\nWennam daab la woto.\n\nRefrain:\n\nTongo yamb saka tongo, ti na viimde ne taaba,\nBi Jésus zind ne yamb daar fâa,\nTi yamb yiikandema pâam ziür.\n\n3.Yamb viim palega kongo pûüuga, noogo toogo bée be,\nBumb fâa pûuga bii boola Jésus,\nBüi da ya tii pûus ye.\n\n4.Bi Zusoaba zind ne yamb daar fâa, hal yamb viima téeka,\nWennam sen lagme bumbu ninga,\nBi ned da welga ye.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-1_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-1_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-1_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-1_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-1_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-1_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-1_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797097776961",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 2,
+      "titre": "Bamb yiri Arzana",
+      "compositeur": "Inconnu",
+      "tonalite": "FaM",
+      "paroles": "1. Bam yi arazana,\nla Bam bas faaN zanga,\nTi yi ton FaaNgeda,\nBam youure ya Jésus.\nBam wenda saNna,\nNeb kisida Bamba,\nBam doge doumsi\ndoogo mam nyinga.\n\nRefrain:\n\nManm nonge Jésus,\nmam peNge Bamba,\nBam ya mam veenem,\nmam vim, mam faaN.\nBam seN yi nyingiri\nti koN mam faaNgere,\nLa Wennam pañga bee Bam poga.\n\n2. Ton Dima kaNsenga,\nBam n sik Eb menga,\nBam keN douniyaN lika,\nSouN-saongo Bam n nya;\nBam dik ton toogo,\nsida ya kwe-nooNgo,\nBam yolse tondo\nne Bam ziim panga.\n\n3. Bam lebege maongo\nkouum dapika zougou,\nBam ki ton nyinga,\nBam venege nongelem.\nBam maanda sore,\ntid bang a vooNre,\nMam mi ti Jésus\nya mam FaaNgeda.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-2_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-2_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-2_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-2_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-2_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-2_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-2_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797097776962",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 3,
+      "titre": "Boudo ka leben be",
+      "compositeur": "Inconnu",
+      "tonalite": "Sib",
+      "paroles": "1. Boudo ka leben be, boudo ka leben be, Neb nins zut sen be Jésus puga\nMaam paama fâagere ne yelwen la kuum toog, ne siiga song pânga,\nBoum nins tôog sên ka toên maane, yaa Wennam sên naane kô maam,\nBamb tuma Bamb biiga tib wan fâag tond, Ne koum la ne yelwena.\n\nRefrain:\n\nAlléluia ! fâagere, fâagere mam paama fâagere,\nAlléluia ! fâagere, Jésus Christ eb fâaga maam\n\n2. Boudo ka leben be, boudo ka leben be, ne eb râmb nins siig song sên tata,\nTond ka toên paam fâagre, Ne tond mense tirlem sân ka ne Jésus Christ,\nLa siig ning sên fâaga Jésus, Ne bèya soutâana makre,\nFâaga mam ne yelwenä la koum t6og, Bab sên so maam viim tèka.\n\n3. Boudo ka leben be, boudo ka leben be, Yemdo, la rabeem fâan loogame,\nWennam kôn mam siiga, sên kôta mam raodo, La rabeem ka le be,\nVaa Siig kông n kônta mam viim, Tond paamda raodo pousgo pouga,\nN ye tên ti tond lebga Wennam kamba, tond tara pouir Bamb nengé.\n\n4. Boudo ka leben be, boudo ka leben be, Jésus Christ kônta mam t6ongere,\nAnda n toëên dôd tond, anda n toên welge mam ne Wennam nongelem,\nToogo bi, kom, wala waodo, ad boumb koens kôn tôoge mam ye,\nAd boumb fâan ya sôma ne eb ramb nins sên Nong Wennam ne b souri fâan.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-3_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-3_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-3_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-3_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-3_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-3_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-3_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797097776963",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 4,
+      "titre": "Flots mugissants",
+      "compositeur": "Inconnu",
+      "tonalite": "Sib",
+      "paroles": "1. Flots mugissants, flots en furie,\nEntourez-moi, je n’ai pas peur :\nQuoi qu’il en soit, paix infinie,\nPuisqu’à la barre est mon sauveur.\n\nRefrain:\n\nLe gouvernail (le gouvernail) de ma nacelle (de ma nacelle),\nOh ! quel repos (oh quel repos), Jésus le tient (Jésus le tient),\nSi dans la nuit(si dans la nuit), mon cœur chancelle(mon cœur chancelle),\nAvec Jésus (avec Jésus), oui tout est bien (avec Jésus, oui tout est bien).\n\n2. Et vous, récifs, écueils, menaces,\nqui présagez plus d’un malheur,\nCalme, je puis vous voir en face,\nPuisqu’à la barre est mon sauveur.\n\n3. Jour après jour, nouveaux orages,\nNouveaux périls : point de frayeur,\nBientôt j’atteins le grand rivage,\nPuisqu’à la barre est mon sauveur.\n\n4. Avec Jésus pour mon pilote,\nPour moi tout est paix et bonheur,\nEn sureté, mon esquif flotte,\nPuisqu’à la barre est mon sauveur.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-4_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-4_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-4_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-4_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-4_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-4_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-4_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797097776964",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 5,
+      "titre": "Gloire à Dieu",
+      "compositeur": "Inconnu",
+      "tonalite": "Re",
+      "paroles": "Soprano:\n\nGloire à Dieu, Gloire à Dieu dans les hauts cieux.\nGloire à Dieu, Gloire à Dieu, Gloire à Dieu dans les hauts cieux.\nEt paix sur terre aux hommes qu'il agrée,\nEt paix sur terre aux hommes, aux hommes qu'il agrée.\nGloire à Dieu, Gloire à Dieu dans les hauts cieux,\nEt paix sur terre et paix et paix et paix et paix sur terre,\nAux hommes paix aux hommes qu'il agrée.\n\nAlto:\n\nGloire à Dieu, Gloire à Dieu dans les hauts cieux.\nGloire à Dieu, Gloire à Dieu Gloire à Dieu dans les hauts cieux.\nEt paix sur terre aux hommes qu'il agrée, Et paix sur terre aux\nhommes qu'il agrée.\nEt paix aux hommes qu'Il agrée.\nGloire à Dieu, Gloire à Dieu dans les hauts cieux,\nEt paix sur terré et paix sur terre aux hommes qu'Il agrée.\nEt paix et paix et paix et paix sur terre aux hommes paix aux\nhommes qu'il agrée.\n\nTénor:\n\nGloire à Dieu, Gloire à Dieu dans les hauts cieux. Et paix sur terre. :\nGloire à Dieu, Gloire à Dieu Gloire à Dieu dans les hauts cieux.\nEt paix sur terre. Et paix sur terre aux hommes qu'il agrée.\nEt paix sur terre aux hommes paix aux hommes qu'Il agrée.\nGloire à Dieu, Gloire à Dieu dans les hauts cieux.\nEt paix sur terre, Et paix sur terre aux hommes qu'Il agrée.\nEt paix, Et paix, Et paix Et paix sur terre aux hommes, paix aux\nhommes qu'Il agrée.\n\nBasse:\n\nEt paix sur terre. Et paix sur terre. Et paix sur terre aux hommes.\nEt paix sur terre aux hommes. Et paix aux hommes qu'Il agrée.\nGloire à Dieu, Gloire à Dieu dans les hauts cieux. Et paix sur terre.\nEt paix, Et paix, Et paix Et paix sur terre aux hommes, aux\nhommes qu'Il agrée.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-5_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-5_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-5_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-5_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-5_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-5_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-5_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797097776965",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 6,
+      "titre": "Il est un seul corps",
+      "compositeur": "Inconnu",
+      "tonalite": "SolM",
+      "paroles": "1.Il est un seul corps, un seul esprit, un seul esprit, un seul esprit,\nUn chef suprême c’est Jésus Christ, le seul Seigneur de l’Eglise,\nS’il a voulu tous nous baptiser d’un même Esprit, c’est pour nous sceller,\nEn un seul corps qui doit révéler, toute sa gloire promise.\n\n2.Un seul baptême d’Esprit de feu, d’Esprit de feu, d’Esprit de feu,\nAnime son église en tout lieu de la même ardente flamme,\nAvec amour mettant en commun ce que la grâce accorde a chacun,\nPar le salut nous ne sommes qu’un, en Christ un cœur et une âme.\n\n3.Pour amener à maturité le corps entier dans l’unité,\nLe Christ de gloire vient le guider par l’apôtre et le prophète,\nPar l’évangéliste défricheur, par le berger avec le docteur,\nQui font des saints, d’aptes bâtisseurs de son église parfaite.\n\n4.Quand tout le corps est dans l’unité, la charité, la sainteté,\nLe Seigneur vient s’y manifester dans sa splendeur et sa gloire,\nDes saints le nombre est multiplié, et les malades sont relevés,\nLe nom de Christ est magnifié, c’est le réveil, la victoire !",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-6_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-6_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-6_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-6_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-6_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-6_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-6_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797097776966",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 7,
+      "titre": "Kiere Jésus",
+      "compositeur": "Inconnu",
+      "tonalite": "DO",
+      "paroles": "1. Kiere na y1 bi yo, J esus dudu nwô vuarna kiere na ne kinu yo\n\n2. À mien la to Jesus ne Nyin dudu nwô vuarna sono ki, wobünû ki\n\n3. Kin na lunga ne yo Jesus dudu nwô vuarna Nyin jié échira zomè\n\nRefrain:\n\nJesus dudu nwô. Vuarna\nNyin pô n kina lunga yila,\nNyin pô n kina lunga yila Jesus dudu nwô Vuarna",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-7_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-7_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-7_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-7_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-7_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-7_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-7_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797097776967",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 8,
+      "titre": "Tond Ba yiri",
+      "compositeur": "Inconnu",
+      "tonalite": "Sol#",
+      "paroles": "1.Mam siiga sen paam yolsego,\nNe a yelle-wena la a namsego;\nM dika m mênga n kô Wennam,\nArazan ya mam nyinga môasâ.\n\nRefrain:\n\nTon Ba yiri ya arzâna,\nJesus n segele ti kô neb faan;\nAsoba sê n sak-d a Jesus,\nNa paam a mênga doogo be.(mêng doogo be)\n\n2. Téedba ya Siiga Song doto,\nJesus dat n ké yâmb süunri;\nPek-y mênse ne Jesus ziim,\nN deege Wennam Siig Sôngo.\n\n3. Yingri ya tond waogre ziinga,\nWennam na tigem Eb kamba;\nLa a Jesus sâ n yaa téedba viim,\nArzân na yi bamb fâa dêénda.\n\n4. Hal baa ton dünyâ ka doto,\nSâ n me ne môod wala sânem;\nT a Jesus sâ n kae ton süunri,\nTond kô paam baa fui arzâna.\n\n5. Tond sâ n nonge tond Ba a Wennam,\nNed süunri fâa la d siiga fâa;\nJesus sâ n wa tond na tün Bamb,\nN kênge tond mêng Ba yiri.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-8_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-8_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-8_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-8_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-8_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-8_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-8_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797097776968",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2026,
+      "numero": 9,
+      "titre": "Wennaam barg sen pebe",
+      "compositeur": "Inconnu",
+      "tonalite": "Sol#",
+      "paroles": "1. Wennam baorego san peebe,\nYaolem daare sen na ta,\nJésus neba sen na wa Wennam taore,\nEb sen yeelege fou-peelese,\nTi di nam ne Jésus Ba,\nEb sen boonda neba youuya m na sake.\n\nRefrain:\n\nEb sen boonda ne ba youuya (3X)\nEb sen boonda ne ba youuya, m na sake.\n\n2. Bi tond mane Jésus toumde,\nNe tond panga daar boud fâäan,\nBi tond togese Jésus nonglem tond nyinga,\nDên tond toumde sên na sigi,\nTond na ta tond Ba nengen,\nEb sên boonda neba youuya m na sake\n\n3. Daar kansenga kongo daare\nsen ki Christ puugé na vuug\nChrist na vuuge Bamb neba né züri,\nBamb nintüusdsa sen na wa tigmi Arzana puga\nEb sen booda neba youuya m na sake.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Basse.mp3"
+      }
     }
   ]
 }
