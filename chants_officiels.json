@@ -522,6 +522,158 @@
         "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Tenor.mp3",
         "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2026_chant-9_Basse.mp3"
       }
+    },
+    {
+      "id": "chant_1797113767448",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2023,
+      "numero": 1,
+      "titre": "A Jacob pang Kougri",
+      "compositeur": "Inconnu",
+      "tonalite": "DO",
+      "paroles": "1. A Jacob pang kugri!\nBamb tuuma fâa zemsa zanga\nBamb nôra sê yeele,\nBamb nuga na pidsi.\n\nAlléluia!(4x)\nYaa Bamb la tond Wennaam(3x)\nYaa Bamb la tond zïi lilidga\n\n2. Yaa wakat sê kô sa,\nla tond Zusoaba nonge tond:\nBamb barka d suur puga,\nkô sa abada ye.\n\nAlléluia !(4x)\nYaa Bamb la tond têeda(3x)\nBamb yaa tond suunoog kasenga.\n\n3. Tond beeba buudu fâa,\nWennaam mi eb sôore tèka;\nBamb nug na t6oge b fâa,\nla Bamb na yolse tond.\n\nAlléluia!(4x)\nninwensa fâa na zoe(3x)\nBamb taore, wa yibeog maasem\n\n4. Bid waog sê ka sèbo,\nBamb yaa tond Wennaam la tond Ba;\nZusoaba bee ne tond,\nana toê n tôoge tond.\n\nAlléluia!(4x)\nBid tôoge ne Jesus(3x)\nBid viimde wa sê tat Bamb yam.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-1_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-1_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-1_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-1_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-1_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-1_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-1_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797113767449",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2023,
+      "numero": 2,
+      "titre": "Bi tal tênbo",
+      "compositeur": "BAMA B. Elisée",
+      "tonalite": "LaM",
+      "paroles": "1. Bii tall téebo, yâmb yell tondo, Jesus na yii dabure,\nLa tond na yâa yâmb neng ne nenga? Na yii sounongo menga;\nTond san yâa yâmb tond na pege yâmba nee tond suyaa faan.\nÔ Zusoaba tond tara téebo!;\nNa yii sounongo menga.\n\n2. Yaa ne namsgo la tônd na kê Wênnaam soolema pugé;\nBi tond tall tond têeba kâenkâe ti yâand yâmb wakate saan ta;\nBi tond mane yâmb tüum neere ti windga na ka ké ye.\nÔ Zusoaba tond tara téebo!\nNa yii sounongo men-ga\n\n3. Ti kê yâmb soolema püugê yaa soab sêe maan yâmb daabo;\nSê sakd yâmb wakate buud fâan,\nna dii nâam arazana;\nBi tond sake yâmb wakat fâan ti di nâam arazana\nÔ Zusoaba tond tara téebo!\nNa yii sounongo menga\n\n4. Na yii sounongo hakiika tond sâa ta arazana;\nTi viimde ne yâmb ziira püuga,\nBee na yii laafi zinga;\nTond na kilsi tond na kaase ti penge tond baa Wennaam\nÔ Zusoaba tond tara téebo!\nNa yii sounongo menga",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-2_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-2_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-2_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-2_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-2_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-2_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-2_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797113767450",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2023,
+      "numero": 3,
+      "titre": "Bi tond maane",
+      "compositeur": "Inconnu",
+      "tonalite": "Fa",
+      "paroles": "1. Bi tond maane Jesus tüuma,\nBoë yinga windig kéeda.\ndüna yaa fâagre daare,\nWakate yaa koèega.\nBi tond maane Bamb tüuma,\nTi nini ketê n né;\nBoë yinga windig dat n kê\nsê n ka toê tüm ye.\n\n2. Bi tond maane Jesus tüuma,\nBoë yinga windig kéeda.\nWüsego na n ka wüm ye ti Jesus wata.\nBi tond kêng Bamb nêngê taotao,\nBi togse Bamb koèga.\nToges neb ti yi yel-wên püga,\nTiyüngo wata.\n\n3. Bitond maane Jesus tüuma,\nBoë yinga windig kéeda.\nBi tond güusi tond mênse,\nwakat yaa koèega.\nBi togse Jésus koèega,\nwilgi dünyä neb fâa,\nBoë yinga yüngo wata\nsê ka toëê n tüm ye.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-3_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-3_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-3_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-3_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-3_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-3_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-3_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797113767451",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2023,
+      "numero": 4,
+      "titre": "Dieu cherche encore",
+      "compositeur": "PAROLES:",
+      "tonalite": "Sol",
+      "paroles": "1. Dieu cherche encore des hommes forts,\nFidèles jusque dans la mort.\nOù sont-ils donc ces cœurs de braves,\nToujours sans peur, aux heures graves?\nOh ! fais de nous de vrais vaillants,\nPour toi, remplis, d'amour brûlant.\nOh ! fais de nous de vrais vaillants,\nPour toi remplis d'amour brûlant.\n\n2. Oui, donne nous la foi des forts,\nQue rien n'abat, que rien n'endort.\nVie ou trépas, mépris ou gloire,\nQu'importe? en toi, c'est la victoire.\nIl règne encore le Dieu vivant,\nEt peut défendre ses enfants.\nIl règne encore le Dieu vivant,\nEt peut défendre ses enfants.\n\n3. Pour la couronne des martyrs,\n11 faut veiller, prier, souffrir,\nEt sur l'étroit sentier des cimes,\nMarcher sans craindre les abîmes.\nNos faibles pas, Dieu les conduit,\nEt sa puissance est notre appui.\nNos faibles pas, Dieu les conduit,\nEt sa puissance est notre appui.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-4_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-4_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-4_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-4_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-4_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-4_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-4_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797113767452",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2023,
+      "numero": 5,
+      "titre": "Jésus Christ est Seigneur",
+      "compositeur": "PAROLES:",
+      "tonalite": "LaM",
+      "paroles": "1. De son trône de clarté, De son ciel de pureté ;\nJésus Christ est descendu Jusqu'à nous, pécheurs perdus.\nDe toujours il était Dieu, Roi de la terre et des cieux ;\nMais, se dépouillant de tout, Jésus vint mourir pour nous.\n\nRefrain:\n\nJésus Christ (Jésus Christ)\nest Seigneur(est Seigneur)\nIl est sorti du tombeau, Il est Scigneur.\nTout genou fléchira, toute langue confessera\nQue Jésus est Seigneur !\n\n2. Il était l'Eternel Roi,\nmais renonçant à ses droits,\nEn simple homme, en serviteur,\nJésus vint vers nous pécheurs.\nBien que Fils, Jésus apprit,\npar les choses qu'il souffrit\nJusqu'à la mort de la croix, L'obéissance et la foi.\n\n3. Jésus s'est humilié ;\nAussi Dieu l'a couronné,\nDans le ciel l'a fait asseoir Sur son trône en tout pouvoir,\nAfin qu'au nom de Jésus,\ntout genou soit abattu\nEt que dans tout l'univers,\nrésonne un puissant concert",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-5_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-5_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-5_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-5_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-5_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-5_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-5_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797113767453",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2023,
+      "numero": 6,
+      "titre": "L'amour est patient",
+      "compositeur": "PAROLES:",
+      "tonalite": "DO",
+      "paroles": "L'amour est patient rempli de bonté\nL'amour ne s'enfle jamais d'orgueil\nIl n'envie pas et ne se vante pas\nL'amour est toujours patient.\n\nIl n'aime pas l'injustice\nMais la vérité\nEt quand tout disparaîtra\nL'amour seul demeura.\n\n     Moore:\nNonglem ya sûmar, la pida nê neerlem\nnonglem ka maan da sûkiir abada\nnonglem ka pêgda, la ka wukda meng ye\nnonglem maanda sû maare\n\nnonglem ka maand sên ka zemse a maanda sida\n\nla bûmb fâa sân wa n looge yaa nonglem bal n paada.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-6_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-6_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-6_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-6_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-6_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-6_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-6_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797113767454",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2023,
+      "numero": 7,
+      "titre": "Tond yaa Zusoab denda",
+      "compositeur": "PAROLES:",
+      "tonalite": "Fa",
+      "paroles": "1. Tond yaa Zusoab dênda\nBi d maane Bamb tuuma,\nBi tônd tü so-sêka sên dabda viim züga;\nZezi kënda ne tônd, bi d da maan dabeem ye,\nBamb güuda tond daar fâan\nLa_B paasda tônd pânga\n\nRefrain :\n\nBi tônd mâo, n_maan tuuma,\nBi tônd mâo, n maan tuuma,\nN_segl n sa, la puuse,\nFifu tônd Dima na le wa.\n\n2. Bi d maane Bémb tuuma,\nBi päkomsôm damba,\nLa neb nins sên menme\nLeb n paame téebo;\nBi sû-soongo ramba zêk n ges dapika\nFâan sên wa Kiris nengê na n paama yolsego.\n\n3. Bi d maane Bämb tuuma\nBämb boonda tôndo fâan.\nKêng taore n paas pânga,\ntigsigu yaa wusgo ;\nBi tônd kô tônd mens fa Wênnaam tuumde yinga;\nKêng taore, kêng taore windiga kéedame.",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-7_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-7_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-7_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-7_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-7_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-7_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-7_Basse.mp3"
+      }
+    },
+    {
+      "id": "chant_1797113767455",
+      "seminaire": "Séminaire Régional (Koudougou)",
+      "annee": 2023,
+      "numero": 8,
+      "titre": "Éternel nous Te louons",
+      "compositeur": "PAROLES:",
+      "tonalite": "Sol",
+      "paroles": "Eternel nous Te louons\nCar Tu en es digne\n\nReçois louange adoration\nPour tous Tes bienfaits\n\nReçois louange, adoration\nPour tous Tes bienfaits\n\nA Toi le règne, la puissance\nEt la gloire pour l'éternité\n\nA Toi le règne, la puissance\nEt la gloire pour l'éternité",
+      "partition": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-8_Partition.jpg",
+      "partitionUrl": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-8_Partition.jpg",
+      "audios": {
+        "ensemble": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-8_Ensemble.mp3",
+        "soprano": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-8_Soprano.mp3",
+        "alto": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-8_Alto.mp3",
+        "tenor": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-8_Tenor.mp3",
+        "basse": "https://github.com/BoulyiTeamDevelopper/ArchiveSeminaire-Admin/releases/download/medias-v1/koudougou-2023_chant-8_Basse.mp3"
+      }
     }
   ]
 }
